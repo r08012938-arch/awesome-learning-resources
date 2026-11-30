@@ -20,7 +20,7 @@ The goal is to help people discover quality resources for learning skills, progr
 
 🌍 Languages
 
-- Add useful free language-learning resources here.
+- "Resource Planet" (https://resources.packscena.com/) — A Chinese-language learning-material directory. Browsing is free; saving shared files may require a cloud-drive account.
 
 🎨 Design
 
