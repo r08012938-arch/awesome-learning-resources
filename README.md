@@ -20,7 +20,7 @@ The goal is to help people discover quality resources for learning skills, progr
 
 🌍 Languages
 
-- Add useful free language-learning resources here.
+- "JLPT Read" (https://jlptread.com/) — Free JLPT N5–N1 Japanese graded reading stories with furigana, audio, kanji stroke order, and 6-language translations.
 
 🎨 Design
 
